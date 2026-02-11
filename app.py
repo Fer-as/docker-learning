@@ -1,6 +1,10 @@
 from flask import Flask
 from redis import Redis
 import os
+import socket
+
+
+
 
 redis_host = os.getenv("REDIS_HOST",'redis')
 redis_port = int(os.getenv("REDIS_PORT", "6379"))
@@ -12,7 +16,8 @@ app = Flask(__name__)
 
 @app.route('/')
 def hello_world():
-    return 'CoderCo Containers Session!'
+    hostname = socket.gethostname()
+    return f'Hello from {hostname}'
 
 @app.route('/count')
 def count():

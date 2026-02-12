@@ -162,3 +162,15 @@ cython_debug/
 #.idea/
 
 /challenge/code
+
+# --- learning binaries / installers ---
+learning/hello_flask/aws*
+learning/hello_flask/awscliv2.zip
+learning/hello_flask/aws/
+learning/hello_flask/awscliv2/
+*.zip
+*.tar.gz
+*.tgz
+*.deb
+*.rpm
+
